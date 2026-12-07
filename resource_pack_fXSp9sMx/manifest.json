@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Models and textures for the HalfLogs Bedrock/NetEase port.",
+    "min_engine_version": [
+      1,
+      21,
+      40
+    ],
+    "name": "Half Logs - Resources",
+    "uuid": "e37a38b5-a42c-482c-af92-214242a81f76",
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "8a116eb4-d2b7-4fc9-9f96-54b59d93a56f",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

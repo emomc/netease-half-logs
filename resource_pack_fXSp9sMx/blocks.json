@@ -1,0 +1,75 @@
+{
+  "format_version": "1.21.40",
+  "emomcbanymmfdzh:oak_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:oak_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_oak_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_oak_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:spruce_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:spruce_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_spruce_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_spruce_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:birch_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:birch_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_birch_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_birch_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:jungle_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:jungle_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_jungle_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_jungle_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:acacia_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:acacia_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_acacia_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_acacia_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:dark_oak_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:dark_oak_log_stairs": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_dark_oak_log_slab": {
+    "sound": "wood"
+  },
+  "emomcbanymmfdzh:stripped_dark_oak_log_stairs": {
+    "sound": "wood"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Bedrock/NetEase port of DimensionalDevelopment HalfLogs: 24 log slabs and stairs.",
+    "min_engine_version": [
+      1,
+      21,
+      40
+    ],
+    "name": "Half Logs - Behavior",
+    "uuid": "0cdb4a13-0a17-45c3-9dd8-fade235c9e2d",
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "6146fb6a-1711-42c7-8518-a257ac5c8e79",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "e37a38b5-a42c-482c-af92-214242a81f76",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

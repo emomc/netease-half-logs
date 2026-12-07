@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "group_name": "itemGroup.name.half_logs.slabs",
+      "icon": "emomcbanymmfdzh:oak_log_slab",
+      "list": [
+        "emomcbanymmfdzh:oak_log_slab",
+        "emomcbanymmfdzh:stripped_oak_log_slab",
+        "emomcbanymmfdzh:spruce_log_slab",
+        "emomcbanymmfdzh:stripped_spruce_log_slab",
+        "emomcbanymmfdzh:birch_log_slab",
+        "emomcbanymmfdzh:stripped_birch_log_slab",
+        "emomcbanymmfdzh:jungle_log_slab",
+        "emomcbanymmfdzh:stripped_jungle_log_slab",
+        "emomcbanymmfdzh:acacia_log_slab",
+        "emomcbanymmfdzh:stripped_acacia_log_slab",
+        "emomcbanymmfdzh:dark_oak_log_slab",
+        "emomcbanymmfdzh:stripped_dark_oak_log_slab"
+      ]
+    },
+    {
+      "group_name": "itemGroup.name.half_logs.stairs",
+      "icon": "emomcbanymmfdzh:oak_log_stairs",
+      "list": [
+        "emomcbanymmfdzh:oak_log_stairs",
+        "emomcbanymmfdzh:stripped_oak_log_stairs",
+        "emomcbanymmfdzh:spruce_log_stairs",
+        "emomcbanymmfdzh:stripped_spruce_log_stairs",
+        "emomcbanymmfdzh:birch_log_stairs",
+        "emomcbanymmfdzh:stripped_birch_log_stairs",
+        "emomcbanymmfdzh:jungle_log_stairs",
+        "emomcbanymmfdzh:stripped_jungle_log_stairs",
+        "emomcbanymmfdzh:acacia_log_stairs",
+        "emomcbanymmfdzh:stripped_acacia_log_stairs",
+        "emomcbanymmfdzh:dark_oak_log_stairs",
+        "emomcbanymmfdzh:stripped_dark_oak_log_stairs"
+      ]
+    }
+  ]
+}

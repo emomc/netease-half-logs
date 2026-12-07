@@ -1,0 +1,10 @@
+{
+  "category": [
+    {
+      "name": "half_logs",
+      "labelText": "itemCategory.name.half_logs",
+      "icon": "textures/ui/half_logs_tab",
+      "sort_by_identifier": false
+    }
+  ]
+}

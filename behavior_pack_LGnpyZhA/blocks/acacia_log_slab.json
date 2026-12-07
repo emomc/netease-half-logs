@@ -1,0 +1,102 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "emomcbanymmfdzh:acacia_log_slab",
+      "category": "half_logs",
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": [
+            "minecraft:vertical_half"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.halflogs.slab_bottom",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hl_acacia_log_side",
+          "render_method": "opaque"
+        },
+        "side": {
+          "texture": "hl_acacia_log_side",
+          "render_method": "opaque"
+        },
+        "end": {
+          "texture": "hl_acacia_log_end",
+          "render_method": "opaque"
+        },
+        "core": {
+          "texture": "hl_acacia_log_core",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          8,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          8,
+          16
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
+      },
+      "minecraft:flammable": {},
+      "minecraft:friction": 0.6,
+      "minecraft:loot": "loot_tables/blocks/acacia_log_slab.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:vertical_half') == 'top'",
+        "components": {
+          "minecraft:geometry": "geometry.halflogs.slab_top",
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

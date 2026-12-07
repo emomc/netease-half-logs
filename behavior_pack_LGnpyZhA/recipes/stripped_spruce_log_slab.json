@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcbanymmfdzh:stripped_spruce_log_slab"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:stripped_spruce_log"
+      }
+    ],
+    "pattern": "###",
+    "key": {
+      "#": {
+        "item": "minecraft:stripped_spruce_log"
+      }
+    },
+    "result": {
+      "item": "emomcbanymmfdzh:stripped_spruce_log_slab",
+      "count": 6
+    }
+  }
+}

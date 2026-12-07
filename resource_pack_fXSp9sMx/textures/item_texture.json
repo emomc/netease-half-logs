@@ -1,0 +1,78 @@
+{
+  "resource_pack_name": "half_logs",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "emomcbanymmfdzh:oak_log_slab": {
+      "textures": "textures/blocks/half_logs/oak_log_end"
+    },
+    "emomcbanymmfdzh:oak_log_stairs": {
+      "textures": "textures/blocks/half_logs/oak_log_side"
+    },
+    "emomcbanymmfdzh:stripped_oak_log_slab": {
+      "textures": "textures/blocks/half_logs/stripped_oak_log_end"
+    },
+    "emomcbanymmfdzh:stripped_oak_log_stairs": {
+      "textures": "textures/blocks/half_logs/stripped_oak_log_side"
+    },
+    "emomcbanymmfdzh:spruce_log_slab": {
+      "textures": "textures/blocks/half_logs/spruce_log_end"
+    },
+    "emomcbanymmfdzh:spruce_log_stairs": {
+      "textures": "textures/blocks/half_logs/spruce_log_side"
+    },
+    "emomcbanymmfdzh:stripped_spruce_log_slab": {
+      "textures": "textures/blocks/half_logs/stripped_spruce_log_end"
+    },
+    "emomcbanymmfdzh:stripped_spruce_log_stairs": {
+      "textures": "textures/blocks/half_logs/stripped_spruce_log_side"
+    },
+    "emomcbanymmfdzh:birch_log_slab": {
+      "textures": "textures/blocks/half_logs/birch_log_end"
+    },
+    "emomcbanymmfdzh:birch_log_stairs": {
+      "textures": "textures/blocks/half_logs/birch_log_side"
+    },
+    "emomcbanymmfdzh:stripped_birch_log_slab": {
+      "textures": "textures/blocks/half_logs/stripped_birch_log_end"
+    },
+    "emomcbanymmfdzh:stripped_birch_log_stairs": {
+      "textures": "textures/blocks/half_logs/stripped_birch_log_side"
+    },
+    "emomcbanymmfdzh:jungle_log_slab": {
+      "textures": "textures/blocks/half_logs/jungle_log_end"
+    },
+    "emomcbanymmfdzh:jungle_log_stairs": {
+      "textures": "textures/blocks/half_logs/jungle_log_side"
+    },
+    "emomcbanymmfdzh:stripped_jungle_log_slab": {
+      "textures": "textures/blocks/half_logs/stripped_jungle_log_end"
+    },
+    "emomcbanymmfdzh:stripped_jungle_log_stairs": {
+      "textures": "textures/blocks/half_logs/stripped_jungle_log_side"
+    },
+    "emomcbanymmfdzh:acacia_log_slab": {
+      "textures": "textures/blocks/half_logs/acacia_log_end"
+    },
+    "emomcbanymmfdzh:acacia_log_stairs": {
+      "textures": "textures/blocks/half_logs/acacia_log_side"
+    },
+    "emomcbanymmfdzh:stripped_acacia_log_slab": {
+      "textures": "textures/blocks/half_logs/stripped_acacia_log_end"
+    },
+    "emomcbanymmfdzh:stripped_acacia_log_stairs": {
+      "textures": "textures/blocks/half_logs/stripped_acacia_log_side"
+    },
+    "emomcbanymmfdzh:dark_oak_log_slab": {
+      "textures": "textures/blocks/half_logs/dark_oak_log_end"
+    },
+    "emomcbanymmfdzh:dark_oak_log_stairs": {
+      "textures": "textures/blocks/half_logs/dark_oak_log_side"
+    },
+    "emomcbanymmfdzh:stripped_dark_oak_log_slab": {
+      "textures": "textures/blocks/half_logs/stripped_dark_oak_log_end"
+    },
+    "emomcbanymmfdzh:stripped_dark_oak_log_stairs": {
+      "textures": "textures/blocks/half_logs/stripped_dark_oak_log_side"
+    }
+  }
+}
